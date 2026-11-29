@@ -15,7 +15,7 @@ class RegularFeeStrategy(FeeStrategy):
 
 class StudentDiscountStrategy(FeeStrategy):
     def calculate_fee(self, base_fee):
-        return base_fee * 0.5  # 50% discount for students
+        return base_fee * 0.1  # 90% discount for students
 
 
 # 2. CREATIONAL PATTERN: Singleton Pattern (Central Database/State Manager)
