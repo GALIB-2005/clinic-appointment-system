@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RUET Medical Clinic Portal</title>
+</head>
+<body>
+    <h1 id="title">RUET Medical Clinic Appointment Portal</h1>
+    <form id="booking-form" onsubmit="bookApp(event)">
+        <label>Patient Name:</label>
+        <input type="text" id="patient-name" required><br><br>
+        <label>Select Doctor:</label>
+        <select id="doctor-select">
+            <option value="Dr. M. Hasan (Professor)">Dr. M. Hasan (Professor) - 650 BDT</option>
+            <option value="Dr. Nadia">Dr. Nadia (Cardiology) - 800 BDT</option>
+        </select><br><br>
+        <label>
+            <input type="checkbox" id="is-student"> RUET Student (50% Discount)
+        </label><br><br>
+        <button type="submit" id="book-btn">Book Appointment</button>
+    </form>
+
+    <p id="confirmation-msg" style="color: green; font-weight: bold;"></p>
+
+    <script>
+        function bookApp(e) {
+            e.preventDefault();
+            const name = document.getElementById("patient-name").value;
+            const doc = document.getElementById("doctor-select").value;
+            const isStudent = document.getElementById("is-student").checked;
+            const fee = isStudent ? "325 BDT" : "650 BDT";
+            document.getElementById("confirmation-msg").innerText =
+                "Confirmed: " + name + " booked with " + doc + " | Fee: " + fee;
+        }
+    </script>
+</body>
+</html>
