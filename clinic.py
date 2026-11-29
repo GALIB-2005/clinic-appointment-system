@@ -35,7 +35,7 @@ class ClinicDatabase:
                 return json.load(f)
         return {
             "doctors": [
-                {"id": 1, "name": "Dr. Hasan", "dept": "Medicine", "fee": 500},
+                {"id": 1, "name": "Dr. Hasan (Professor)", "dept": "Medicine", "fee": 600},
                 {"id": 2, "name": "Dr. Nadia", "dept": "Cardiology", "fee": 800},
                 {"id": 3, "name": "Dr. Karim", "dept": "Orthopedics", "fee": 600}
             ],
