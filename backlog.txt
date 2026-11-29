@@ -1,0 +1,8 @@
+Project: Clinic Appointment System
+Process Model: Agile Scrum
+
+Sprint 1 Backlog:
+1. View available doctors
+2. Book an appointment (Singleton Pattern for Clinic Manager)
+3. View all booked appointments
+4. Cancel an appointment
